@@ -27,8 +27,9 @@ Abaixo, dividido por tópicos, estão listadas as boas práticas seguidas neste 
 
 ###Comentários
 
-* Utilizar poucos comentários;
-* Utilizar comentários gerados por JavaDoc;
+* Utilizar comentários somente se necessário;
+* Comentários enxutos e objetivos;
+* Evitar o uso de comentário pessoais, ou de marcação como _TO-DO_;
 
 ###Formatação
 
