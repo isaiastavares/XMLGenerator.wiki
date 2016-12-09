@@ -65,8 +65,40 @@ Abaixo, dividido por tópicos, estão listadas as boas práticas seguidas neste 
 
 ###Estrutura de Pacotes
 
+**Pacotes de Código-Fonte**
+Prefixo = br.ufg.inf.generator.
+* main
+* validadores.valores
+* validadores.xml
+* validadores.xml.esquema
+* xml.conversor
+* xml.estrutura
+* xml.estrutura.caracteristicaspaf
+* xml.estrutura.comum
+* xml.estrutura.desenvolvedora
+* xml.estrutura.identificacaopaf
+* xml.estrutura.mensagem
+* xml.estrutura.otc
+* xml.estrutura.sistemasgestao
+* xml.transformadores
+* xml.md5
+* xml.transformadores
 
-
+**Pacotes de Testes**
+Prefixo = br.ufg.inf.generator.
+* validadores.valores
+* validadores.xml
+* xml.conversor
+* xml.estrutura
+* xml.estrutura.caracteristicaspaf
+* xml.estrutura.comum
+* xml.estrutura.desenvolvedora
+* xml.estrutura.identificacaopaf
+* xml.estrutura.mensagem
+* xml.estrutura.otc
+* xml.estrutura.sistemasgestao
+* xml.md5
+* xml.transformadores
 
 
 
